@@ -4,15 +4,15 @@
 [![Citations](https://img.shields.io/badge/Citations-500%2B-brightgreen)](https://scholar.google.com/scholar?cites=15338847391777798283)
 [![Stars](https://img.shields.io/github/stars/layumi/Seg-Uncertainty)](https://github.com/layumi/Seg-Uncertainty/stargazers)
 
-![](https://github.com/layumi/Seg_Uncertainty/blob/master/Visual.jpg)
+![](Visual.jpg)
 
-[Zhedong Zheng](zdzheng.xyz), [Yi Yang](https://reler.net)
+[Zhedong Zheng](https://zdzheng.xyz), [Yi Yang](https://reler.net)
 
-In this repo, we provide the code for the two papers, i.e., 
+In this repo, we provide the code for the two papers:
 
-- MRNet：[Unsupervised Scene Adaptation with Memory Regularization in vivo](https://arxiv.org/pdf/1912.11164.pdf), IJCAI (2020)
+1. **MRNet**: Unsupervised Scene Adaptation with Memory Regularization in vivo. IJCAI 2020. [[Paper page]](https://zdzheng.xyz/publication/Unsuperv2020) [[arXiv]](https://arxiv.org/abs/1912.11164) [[PDF]](https://arxiv.org/pdf/1912.11164.pdf)
 
-- MRNet+Rectifying: [Rectifying Pseudo Label Learning via Uncertainty Estimation for Domain Adaptive Semantic Segmentation](https://arxiv.org/pdf/2003.03773.pdf), IJCV (2021) [[中文介绍]](https://zhuanlan.zhihu.com/p/130220572) [[Poster]](https://zdzheng.xyz/files/valse_ijcv_poster.pdf)
+2. **MRNet + Rectifying**: Rectifying Pseudo Label Learning via Uncertainty Estimation for Domain Adaptive Semantic Segmentation. IJCV 2021. [[Paper page]](https://zdzheng.xyz/publication/Rectifyi2021) [[arXiv]](https://arxiv.org/abs/2003.03773) [[PDF]](https://arxiv.org/pdf/2003.03773.pdf) [[中文介绍]](https://zhuanlan.zhihu.com/p/130220572) [[Poster]](https://zdzheng.xyz/files/valse_ijcv_poster.pdf)
 
 - [[中文介绍视频]](https://www.bilibili.com/video/BV14p4y1s77p) 
 
@@ -145,18 +145,24 @@ Alternatively, you could download extra two datasets from [SYNTHIA] and [OxfordR
 
  ### Citation
  ```bibtex
- @inproceedings{zheng2020unsupervised,
-   title={Unsupervised Scene Adaptation with Memory Regularization in vivo},
-   author={Zheng, Zhedong and Yang, Yi},
-   booktitle={IJCAI},
-   year={2020}
- }
- @article{zheng2021rectifying,
-   title={Rectifying Pseudo Label Learning via Uncertainty Estimation for Domain Adaptive Semantic Segmentation },
-   author={Zheng, Zhedong and Yang, Yi},
-   journal={International Journal of Computer Vision (IJCV)},
-   doi={10.1007/s11263-020-01395-y},
-   note={\mbox{doi}:\url{10.1007/s11263-020-01395-y}},
-   year={2021}
- }
+@inproceedings{zheng2020unsupervised,
+  title={Unsupervised Scene Adaptation with Memory Regularization in vivo},
+  author={Zheng, Zhedong and Yang, Yi},
+  booktitle={IJCAI},
+  year={2020},
+  url={https://zdzheng.xyz/publication/Unsuperv2020},
+  eprint={1912.11164},
+  archivePrefix={arXiv}
+}
+@article{zheng2021rectifying,
+  title={Rectifying Pseudo Label Learning via Uncertainty Estimation for Domain Adaptive Semantic Segmentation },
+  author={Zheng, Zhedong and Yang, Yi},
+  journal={International Journal of Computer Vision (IJCV)},
+  doi={10.1007/s11263-020-01395-y},
+  note={\mbox{doi}:\url{10.1007/s11263-020-01395-y}},
+  year={2021},
+  url={https://zdzheng.xyz/publication/Rectifyi2021},
+  eprint={2003.03773},
+  archivePrefix={arXiv}
+}
  ```
