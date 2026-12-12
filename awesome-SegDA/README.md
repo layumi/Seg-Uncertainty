@@ -30,6 +30,7 @@ Results on the two standard synthetic-to-real benchmarks for this task. All numb
 | 2023 | PiPa (on HRDA) | ACM MM2023 | MiT-B5 | 75.6 | [code](https://github.com/chen742/PiPa) |
 | 2023 | MIC (on HRDA) | CVPR2023 | MiT-B5 | 75.9 | [code](https://github.com/lhoyer/MIC) |
 | 2024 | CoPT (on MIC) | ECCV2024 | MiT-B5 | 76.1 | [code](https://github.com/cfmata/CoPT) |
+| 2024 | PiPa++ (on HRDA) ‡ | arXiv2024 | MiT-B5 | 76.6 | - |
 | 2024 | DCF † (on MIC) | ACM MM2024 | MiT-B5 | 77.7 | [code](https://github.com/chen742/DCF) |
 | 2025 | BLDA (on MIC) | ICML2025 | MiT-B5 | 77.1 | [code](https://github.com/Woof6/BLDA) |
 | - | Supervised on Cityscapes train labels | - | MiT-B5 | 77.6 | - |
@@ -51,11 +52,13 @@ Results on the two standard synthetic-to-real benchmarks for this task. All numb
 | 2023 | MIC (on HRDA) | CVPR2023 | MiT-B5 | 67.3 | [code](https://github.com/lhoyer/MIC) |
 | 2023 | PiPa (on HRDA) | ACM MM2023 | MiT-B5 | 68.2 | [code](https://github.com/chen742/PiPa) |
 | 2024 | CoPT (on MIC) | ECCV2024 | MiT-B5 | 67.4 | [code](https://github.com/cfmata/CoPT) |
+| 2024 | PiPa++ (on HRDA) ‡ | arXiv2024 | MiT-B5 | 68.7 | - |
 | 2024 | DCF † (on MIC) | ACM MM2024 | MiT-B5 | 69.3 | [code](https://github.com/chen742/DCF) |
 | 2025 | BLDA (on MIC) | ICML2025 | MiT-B5 | 69.1 | [code](https://github.com/Woof6/BLDA) |
 
 **Notes**
 - "†" marks methods that additionally train with depth data. Their scores are not directly comparable with the RGB-only methods.
+- "‡" marks a preprint that has not completed peer review ([PiPa++](https://arxiv.org/abs/2407.17101), arXiv 2024, under TMM review). It is the extended version of [PiPa](https://arxiv.org/abs/2211.07609) (ACM MM2023) and has no public code; the [PiPa repository](https://github.com/chen742/PiPa) only covers the 2023 version. Its gain over PiPa (+1.0 on GTA5, +0.5 on SYNTHIA) is inside the report-to-report spread described below.
 - The two tables are **not comparable with each other**. GTA5 → Cityscapes is evaluated over 19 classes while SYNTHIA → Cityscapes is evaluated over the 16 shared classes. For SYNTHIA the mIoU must be averaged over 16 classes; averaging over 19 under-reports the score by about 4 points.
 - Both tables are a timeline rather than a strict ranking, because the protocol changes over time (backbone, crop size, single-scale or sliding-window inference). The backbone is the dominant factor: HRDA reaches 63.0 with DeepLabV2 and 73.8 with MiT-B5.
 - Values come from the original papers or from the comparison tables of MIC (CVPR2023), DiDA (NeurIPS2025) and BLDA (ICML2025). The same method can differ by about 1 mIoU between reports (MIC is 75.9 in its own paper and 74.61 in CoPT), so a gap below about 1.5 mIoU should not be read as progress.
